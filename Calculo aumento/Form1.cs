@@ -49,6 +49,11 @@ namespace Calculo_aumento
                 button1.Text = "Calcular aumento";
             }
         }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
     }
     
 }
